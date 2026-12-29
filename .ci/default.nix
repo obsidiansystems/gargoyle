@@ -1,17 +1,11 @@
 { }:
 let
-  nixos2311 = import ./nixpkgs/23.11 {};
-  pkgs = nixos2311;
+  pkgs = import ./nixpkgs/unstable {};
   inherit (pkgs) lib;
-  inherit (pkgs.haskell.lib) doJailbreak dontCheck markUnbroken overrideCabal;
   ghcs = {
-
-    "ghc8107" = pkgs;
-    "ghc902" = pkgs;
-    "ghc928" = pkgs;
-    "ghc948" = pkgs;
-    "ghc963" = pkgs;
-    "ghc981" = import ./nixpkgs/unstable {};
+    "ghc98" = pkgs;
+    "ghc910" = pkgs;
+    "ghc912" = pkgs;
   };
   build =
     { nixpkgs

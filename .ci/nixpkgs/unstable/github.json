@@ -3,6 +3,6 @@
   "repo": "nixpkgs",
   "branch": "nixpkgs-unstable",
   "private": false,
-  "rev": "e2dd4e18cc1c7314e24154331bae07df76eb582f",
-  "sha256": "19zbxf7rb787jvyrfhl4z9sn3aisd6xvx6ikybbi75ym9sy39jds"
+  "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
+  "sha256": "1mk4kkd7856bfwzvy8b2hkx1mj02rffhi6vx7rh2al7navhpsdsz"
 }

@@ -11,7 +11,7 @@ synopsis:           Connect to gargoyle-managed postgresql instances
 extra-source-files: ChangeLog.md
 category:           System
 description:        A convenience utility for connecting to a postgresql instance managed by gargoyle.
-tested-with:        GHC ==8.6.5 || ==8.8.4 || ==8.10.7 || ==9.0.2 || ==9.8.2 || ==9.10.1 || ==9.12.2
+tested-with:        GHC ==9.8.4 || ==9.10.3 || ==9.12.4
 
 library
   exposed-modules:  Gargoyle.PostgreSQL.Connect
