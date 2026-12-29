@@ -28,7 +28,7 @@ jobs:
       - name: install postgres
         run: |
           sudo apt-get update
-          sudo apt-get install postgresql-16
-          echo "/usr/lib/postgresql/16/bin" >> $GITHUB_PATH
+          sudo apt-get install -y postgresql libpq-dev
+          pg_config --bindir >> "$GITHUB_PATH"
       - name: build all
         run: cabal build all
